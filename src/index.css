@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Use the Google-hosted families you added in index.html */
+@layer base{
+  html{
+    font-family: "Lora", ui-serif, Georgia, serif;
+    font-size: 15px;          /* optional: smaller default text */
+    line-height: 1.6;         /* nicer paragraph rhythm */
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  html[dir="rtl"]{
+    font-family: "Noto Serif Arabic", ui-serif, Georgia, serif;
+  }
+}
